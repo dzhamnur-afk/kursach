@@ -1,0 +1,6 @@
+{
+  "name": "Proxy Pattern Educational Guide",
+  "description": "An interactive, modern educational site explaining the Proxy Design Pattern with live caching simulation, flowcharts, and clear code examples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
